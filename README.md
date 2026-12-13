@@ -1,5 +1,10 @@
 # Personal Finance Insights – API
 
+> **This service moved.** The code is now the Finance module of
+> [HestiaBackend](https://github.com/guibilar/HestiaBackend) (`src/Modules/Finance`, schema `finance`).
+> New work goes there. To move the data of a running server, follow the section "Finance" in the HestiaBackend README
+> (`scripts/migrate-finance-data.sql`). Keep this repository only until the move is done and checked.
+
 ASP.NET Core 8 API behind the [Personal Finance Insights frontend](https://github.com/guibilar/PersonalFinanceInsightsFrontend):
 imports bank statements, categorises spending, tracks budgets and serves the dashboard reports.
 PostgreSQL via EF Core.
